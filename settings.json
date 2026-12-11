@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "mobspawnercreeper.aternos.me",
-    "port": 43528,
-    "version": "1.21",
+    "ip": "buildingtheshit.aternos.me",
+    "port": 61151,
+    "version": "1.21.1",
     "try-creative": false
   },
   "position": {
